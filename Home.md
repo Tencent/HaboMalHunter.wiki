@@ -65,6 +65,25 @@ cp ./log/output.zip /media/sf_Source/
 ![png4](https://cloud.githubusercontent.com/assets/717403/21881288/a131b122-d8de-11e6-8e51-bba6c68de425.png)
 
 
+## 四、Linux ELF病毒简介
+
+因为此次开源的项目主要针对的是Linux平台上的ELF病毒分析，这里简单介绍一下ELF病毒的一些基本情况。
+Linux平台下(x86, x64) ELF病毒中常见病毒的恶意行为模式均为连接C&C, 接受指令，进行DDOS攻击， 按照大类属于Botnet。其中按类型和按报毒名占比如下。本节会对排名第一的Gafgyt进行简介。
+
+![png5](https://cloud.githubusercontent.com/assets/717403/21881400/16bd44ba-d8df-11e6-8a16-9bc2119cda21.png)
+
+根据报毒名词频统计，按病毒名，前四位是：gafgyt, rex, mirai 和 lightaidra
+
+![png6](https://cloud.githubusercontent.com/assets/717403/21881427/3abc86aa-d8df-11e6-92e8-bec42246e7c0.png)
+
+### 1.Gafgyt
+此病毒会连接C&C服务器，接受控制命令，然后上传信息和发起DDOS攻击[1].另有分析指出此病毒使用了shellshock漏洞( CVE-2014-6271 )进行攻击[2]。此病毒主要利用shellshock漏洞进行扫描，然后尝试获得远程控制权限[3]。哈勃可以监控到发往174.140.169.114:5的TCP请求。
+
+## 六、参考资料
+
+1. https://www.symantec.com/security_response/writeup.jsp?docid=2014-100222-5658-99&tabid=2
+1. http://telussecuritylabs.com/threats/show/TSL20140925-03
+1. http://www.trendmicro.com/vinfo/us/threat-encyclopedia/malware/ELF_BASHLITE.A
 
 
 
