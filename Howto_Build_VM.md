@@ -63,7 +63,21 @@ service ssh start
 
 ![png13](https://cloud.githubusercontent.com/assets/717403/21883880/fe11f8b8-d8eb-11e6-8582-4ef164ca7c77.png)
 
+等脚本运行完成后，运行命令poweroff, 虚拟机制作完成。建议从VirtualBox界面中选择导出虚拟机，保存成为OVA格式，用于虚拟机备份，如图，预计需要20分钟。
 
+![png14](https://cloud.githubusercontent.com/assets/717403/21884104/eb73134e-d8ec-11e6-95e1-532ea3daa42b.png)
+
+5．导入虚拟机
+
+如果你得到的是已经更新后的虚拟机镜像，可以将镜像导入，如图。
+
+![png15](https://cloud.githubusercontent.com/assets/717403/21884161/1a0c5968-d8ed-11e6-980e-7cb6e3a5e00a.png)
+
+导入后，使用第4步的命令，切换到root身份，并且确认代码可以通过共享文件夹复制到/root/路径下，如图11. 并且创建镜像，保存这个初始状态。
+
+![png16](https://cloud.githubusercontent.com/assets/717403/21884181/31cebf50-d8ed-11e6-8f8b-488ef2817482.png)
+
+得到了最终的分析环境。
 
 ## 三、参考资料
 1. https://www.virtualbox.org/
