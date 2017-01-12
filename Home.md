@@ -49,6 +49,23 @@ bash package.sh
 ```
 ![png2](https://cloud.githubusercontent.com/assets/717403/21881200/01f37460-d8de-11e6-852f-3b48fe87b95f.png)
 
+### 4.进行分析
+
+本次使用测试文件 ./test/bin/read.32.elf 进行测试。使用如下命令:
+其中第二条命令会将分析结果拷贝到虚拟机外，用于分析人员阅读。
+
+```
+python AnalyzeControl.py -v -l ./test/bin/read.32.elf
+cp ./log/output.zip /media/sf_Source/
+```
+![png3](https://cloud.githubusercontent.com/assets/717403/21881257/5b2aaf1c-d8de-11e6-8551-63c1cf8a5ad7.png)
+
+分析结果中，output.static 是静态分析结果，output.dynamic 是动态分析结果，system.log是运行时的日志。同时也可以结合哈勃分析系统 (https://habo.qq.com) 中的结果展示进行样本分析。
+
+![png4](https://cloud.githubusercontent.com/assets/717403/21881288/a131b122-d8de-11e6-8e51-bba6c68de425.png)
+
+
+
 
 
 
