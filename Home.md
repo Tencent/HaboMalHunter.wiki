@@ -79,11 +79,15 @@ Linux平台下(x86, x64) ELF病毒中常见病毒的恶意行为模式均为连�
 ### 1.Gafgyt
 此病毒会连接C&C服务器，接受控制命令，然后上传信息和发起DDOS攻击[1].另有分析指出此病毒使用了shellshock漏洞( CVE-2014-6271 )进行攻击[2]。此病毒主要利用shellshock漏洞进行扫描，然后尝试获得远程控制权限[3]。哈勃可以监控到发往174.140.169.114:5的TCP请求。
 
+## 五、总结
+
+本篇文章对哈勃分析系统Linux开源版的使用进行了简单介绍，欢迎大家一起来完善这个开源项目。为了心中的技术梦想，让我们通过每一行代码，每一次提交来探寻。
+
 ## 六、参考资料
 
 1. https://www.symantec.com/security_response/writeup.jsp?docid=2014-100222-5658-99&tabid=2
-1. http://telussecuritylabs.com/threats/show/TSL20140925-03
-1. http://www.trendmicro.com/vinfo/us/threat-encyclopedia/malware/ELF_BASHLITE.A
+2. http://telussecuritylabs.com/threats/show/TSL20140925-03
+3. http://www.trendmicro.com/vinfo/us/threat-encyclopedia/malware/ELF_BASHLITE.A
 
 
 
