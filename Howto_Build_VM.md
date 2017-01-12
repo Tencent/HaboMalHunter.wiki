@@ -42,6 +42,28 @@ Md5: 606159d4be7da3df0505592a09af6ba3
 
 首先进入root模式，并开启ssh服务。
 
+```
+sudo su -
+service ssh start
+```
+
+然后连接ssh服务，连接参数如图。用户名密码使用默认的remnux/malware.
+
+![png11](https://cloud.githubusercontent.com/assets/717403/21883730/6f9fed24-d8eb-11e6-94ed-95a8f9a5f7b2.png)
+
+验证ssh正常后，可以通过sftp将代码上传到虚拟机内部，更新虚拟机只会用到代码中util/update_image/update_image.sh 这一个脚本文件。
+根据自身网络环境相应的修改update_image.sh。例如如果网络环境是借助代理服务器进行网络访问，请修改CFG_Enable_Proxy=1, 然后填入对应的代理服务器地址到PROXY_URL. 如图.
+
+![png12](https://cloud.githubusercontent.com/assets/717403/21883859/e01a94c8-d8eb-11e6-994c-b8c2774c2df2.png)
+
+接着修改CFG_INSTALL_VBOX_TOOLS=1 用于自动安装虚拟机插件。
+然后从VirtualBox界面选择设备->安装增强功能，虚拟机插件的安装文件会作为磁盘加载。但是因为无法自动运行，需要运行update_image.sh从代码中安装。
+
+最后以root身份运行 update_image.sh 进行软件升级和安装操作，如图
+
+![png13](https://cloud.githubusercontent.com/assets/717403/21883880/fe11f8b8-d8eb-11e6-8582-4ef164ca7c77.png)
+
+
 
 ## 三、参考资料
 1. https://www.virtualbox.org/
