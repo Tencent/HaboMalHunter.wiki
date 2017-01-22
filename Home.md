@@ -84,7 +84,7 @@ Linux平台下(x86, x64) ELF病毒中常见病毒的恶意行为模式均为连�
 本篇文章对哈勃分析系统Linux开源版的使用进行了简单介绍，欢迎大家一起来完善这个开源项目。为了心中的技术梦想，让我们通过每一行代码，每一次提交来探寻。
 
 ## 六、参考资料
-
+ 
 1. https://www.symantec.com/security_response/writeup.jsp?docid=2014-100222-5658-99&tabid=2
 2. http://telussecuritylabs.com/threats/show/TSL20140925-03
 3. http://www.trendmicro.com/vinfo/us/threat-encyclopedia/malware/ELF_BASHLITE.A
